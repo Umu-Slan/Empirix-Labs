@@ -1,0 +1,438 @@
+{
+  "pages": [
+    {
+      "file": "index.html",
+      "path": "/",
+      "lang": "en",
+      "alternate": "/ar/",
+      "type": "home",
+      "title": "Ecommerce Marketing Agency GCC | Gulf, Europe & US | Empirix Labs",
+      "description": "Empirix Labs — full-stack ecommerce growth agency. Performance marketing, Shopify & web CRO, AI content, email & Reels. One team for profitable scale across the GCC, Europe & the United States.",
+      "keywords": "ecommerce marketing agency GCC, performance marketing Saudi Arabia, Shopify agency UAE, media buying Gulf, CRO agency, DTC growth agency, ecommerce agency Europe",
+      "priority": 1.0,
+      "changefreq": "weekly",
+      "breadcrumb": []
+    },
+    {
+      "file": "ar/index.html",
+      "path": "/ar/",
+      "lang": "ar",
+      "alternate": "/",
+      "type": "home",
+      "title": "وكالة تسويق تجارة إلكترونية للخليج | إمبيريكس لابز",
+      "description": "إمبيريكس لابز — وكالة نمو متكاملة للتجارة الإلكترونية. تسويق أداء، مواقع وتحويل، محتوى بالذكاء الاصطناعي، بريد إلكتروني وريلز. فريق واحد لنمو مربح في الخليج أولاً — ثم أوروبا وأمريكا.",
+      "keywords": "وكالة تسويق تجارة إلكترونية الخليج, تسويق أداء السعودية, وكالة شوبيفاي الإمارات, شراء إعلاني الخليج, تحسين التحويل, شراء إعلاني",
+      "priority": 1.0,
+      "changefreq": "weekly",
+      "breadcrumb": []
+    },
+    {
+      "file": "services.html",
+      "path": "/services.html",
+      "lang": "en",
+      "alternate": "/ar/services.html",
+      "type": "services",
+      "title": "Ecommerce Growth Services | Media, Web, Content & Email | Empirix Labs",
+      "description": "Explore Empirix Labs services: paid media & performance marketing, web development & CRO, AI creative, email retention, content production & short-form video for ecommerce brands.",
+      "keywords": "ecommerce marketing services, performance marketing services, web development agency GCC, email marketing ecommerce Gulf",
+      "priority": 0.9,
+      "changefreq": "weekly",
+      "breadcrumb": [{ "name": "Services", "path": "/services.html" }]
+    },
+    {
+      "file": "ar/services.html",
+      "path": "/ar/services.html",
+      "lang": "ar",
+      "alternate": "/services.html",
+      "type": "services",
+      "title": "خدمات نمو التجارة الإلكترونية | إعلانات ومواقع ومحتوى | إمبيريكس لابز",
+      "description": "خدمات إمبيريكس لابز: شراء إعلاني وتسويق أداء، تطوير مواقع وتحسين تحويل، إبداع بالذكاء الاصطناعي، بريد إلكتروني، إنتاج محتوى وفيديو قصير.",
+      "keywords": "خدمات تسويق تجارة إلكترونية, تسويق أداء, تطوير مواقع الخليج, بريد إلكتروني متاجر الخليج",
+      "priority": 0.9,
+      "changefreq": "weekly",
+      "breadcrumb": [{ "name": "خدماتنا", "path": "/ar/services.html" }]
+    },
+    {
+      "file": "about.html",
+      "path": "/about.html",
+      "lang": "en",
+      "alternate": "/ar/about.html",
+      "type": "about",
+      "title": "About Empirix Labs | GCC-First Ecommerce Growth Team",
+      "description": "Meet Empirix Labs — 8+ years scaling ecommerce brands. Meta, Google, TikTok & Klaviyo partners. 40+ growth marketers, media buyers & creatives focused on profitable ROAS.",
+      "keywords": "about Empirix Labs, ecommerce agency GCC, performance marketing Saudi Arabia, Meta business partner agency",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "breadcrumb": [{ "name": "About", "path": "/about.html" }]
+    },
+    {
+      "file": "ar/about.html",
+      "path": "/ar/about.html",
+      "lang": "ar",
+      "alternate": "/about.html",
+      "type": "about",
+      "title": "من نحن | فريق نمو التجارة الإلكترونية | إمبيريكس لابز",
+      "description": "تعرّف على إمبيريكس لابز — أكثر من 8 سنوات في توسيع علامات التجارة الإلكترونية. شركاء Meta وGoogle وTikTok. فريق نمو وإعلانات وإبداع يركز على الربحية.",
+      "keywords": "من نحن إمبيريكس لابز, وكالة تجارة إلكترونية الخليج, تسويق أداء السعودية, فريق تسويق أداء",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "breadcrumb": [{ "name": "من نحن", "path": "/ar/about.html" }]
+    },
+    {
+      "file": "contact.html",
+      "path": "/contact.html",
+      "lang": "en",
+      "alternate": "/ar/contact.html",
+      "type": "contact",
+      "title": "Contact Empirix Labs | Free Ecommerce Growth Consultation",
+      "description": "Contact Empirix Labs for a free ecommerce growth consultation. Email grow@empirixlabs.com or send your brief — response within 24 hours. Sun–Thu 10am–6pm (Gulf & EU-friendly hours).",
+      "keywords": "contact ecommerce agency GCC, hire performance marketing agency, Empirix Labs contact",
+      "priority": 0.95,
+      "changefreq": "monthly",
+      "breadcrumb": [{ "name": "Contact", "path": "/contact.html" }]
+    },
+    {
+      "file": "ar/contact.html",
+      "path": "/ar/contact.html",
+      "lang": "ar",
+      "alternate": "/contact.html",
+      "type": "contact",
+      "title": "تواصل مع إمبيريكس لابز | استشارة نمو مجانية",
+      "description": "تواصل مع إمبيريكس لابز لاستشارة نمو مجانية. grow@empirixlabs.com أو املأ النموذج — رد خلال 24 ساعة. الأحد–الخميس 10ص–6م (توقيت الخليج وأوروبا).",
+      "keywords": "تواصل وكالة تجارة إلكترونية, استشارة تسويق أداء, إمبيريكس لابز",
+      "priority": 0.95,
+      "changefreq": "monthly",
+      "breadcrumb": [{ "name": "تواصل معنا", "path": "/ar/contact.html" }]
+    },
+    {
+      "file": "services/performance-marketing.html",
+      "path": "/services/performance-marketing.html",
+      "lang": "en",
+      "alternate": "/ar/services/performance-marketing.html",
+      "type": "service",
+      "serviceName": "Performance Marketing & Media Buying",
+      "title": "Performance Marketing Agency GCC | Meta & Google Ads KSA & UAE | Empirix Labs",
+      "description": "Scale profitably with Empirix Labs performance marketing. Meta, Google & TikTok media buying, creative testing & ROAS-focused campaigns for ecommerce brands in the GCC, Europe & the US.",
+      "keywords": "performance marketing agency GCC, Meta ads Saudi Arabia, Meta ads UAE, Google ads ecommerce, media buying MENA, ROAS scaling",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "Services", "path": "/services.html" },
+        { "name": "Performance Marketing", "path": "/services/performance-marketing.html" }
+      ]
+    },
+    {
+      "file": "ar/services/performance-marketing.html",
+      "path": "/ar/services/performance-marketing.html",
+      "lang": "ar",
+      "alternate": "/services/performance-marketing.html",
+      "type": "service",
+      "serviceName": "تسويق الأداء والشراء الإعلاني",
+      "title": "وكالة تسويق أداء الخليج | إعلانات Meta وGoogle | إمبيريكس لابز",
+      "description": "وسّع مبيعاتك بربحية مع تسويق الأداء من إمبيريكس لابز. شراء إعلاني Meta وGoogle وTikTok، اختبارات إبداعية وحملات مركّزة على ROAS للتجارة الإلكترونية.",
+      "keywords": "وكالة تسويق أداء الخليج, إعلانات ميتا السعودية, جوجل ادز تجارة إلكترونية, شراء إعلاني",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "خدماتنا", "path": "/ar/services.html" },
+        { "name": "تسويق الأداء", "path": "/ar/services/performance-marketing.html" }
+      ]
+    },
+    {
+      "file": "services/web-development.html",
+      "path": "/services/web-development.html",
+      "lang": "en",
+      "alternate": "/ar/services/web-development.html",
+      "type": "service",
+      "serviceName": "Web Development & CRO",
+      "title": "Shopify & Ecommerce Web Development GCC | CRO Agency | Empirix Labs",
+      "description": "Empirix Labs builds high-converting Shopify & ecommerce stores. UX audits, A/B testing, checkout optimization & mobile-first development for brands in the GCC, Europe & the US.",
+      "keywords": "Shopify development GCC, Shopify agency UAE, ecommerce web development, CRO agency, conversion optimization Shopify",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "Services", "path": "/services.html" },
+        { "name": "Web Development", "path": "/services/web-development.html" }
+      ],
+      "faq": [
+        {
+          "q": "Can you work with clients remotely?",
+          "a": "Absolutely. We collaborate with brands worldwide via video calls and project tools."
+        },
+        {
+          "q": "How long does a web design project typically take?",
+          "a": "Timeline depends on scope; we share a realistic plan before kickoff."
+        },
+        {
+          "q": "Do you offer website maintenance services?",
+          "a": "Yes — updates, security, and performance optimization."
+        },
+        {
+          "q": "Will my website be mobile-friendly?",
+          "a": "Yes. Every build is mobile-first and responsive."
+        }
+      ]
+    },
+    {
+      "file": "ar/services/web-development.html",
+      "path": "/ar/services/web-development.html",
+      "lang": "ar",
+      "alternate": "/services/web-development.html",
+      "type": "service",
+      "serviceName": "تطوير المواقع وتحسين التحويل",
+      "title": "تطوير متاجر Shopify ومواقع تجارة إلكترونية | إمبيريكس لابز",
+      "description": "إمبيريكس لابز تبني متاجر Shopify ومواقع تحوّل عالية. تدقيق UX، اختبار A/B، تحسين الدفع وتطوير موبايل أولاً في الخليج وأوروبا وأمريكا.",
+      "keywords": "تطوير شوبيفاي الخليج, شوبيفاي الإمارات, تطوير مواقع تجارة إلكترونية, وكالة تحسين تحويل",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "خدماتنا", "path": "/ar/services.html" },
+        { "name": "تطوير المواقع", "path": "/ar/services/web-development.html" }
+      ]
+    },
+    {
+      "file": "services/ai-content-creation.html",
+      "path": "/services/ai-content-creation.html",
+      "lang": "en",
+      "alternate": "/ar/services/ai-content-creation.html",
+      "type": "service",
+      "serviceName": "AI Content Creation",
+      "title": "AI Content Creation for Ecommerce Brands | Empirix Labs",
+      "description": "Speed up creative without sacrificing quality. Empirix Labs uses AI tools for product visuals, ad variations & concepts that fuel performance campaigns.",
+      "keywords": "AI content creation ecommerce, AI product photography, AI ad creative agency",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "Services", "path": "/services.html" },
+        { "name": "AI Content", "path": "/services/ai-content-creation.html" }
+      ]
+    },
+    {
+      "file": "ar/services/ai-content-creation.html",
+      "path": "/ar/services/ai-content-creation.html",
+      "lang": "ar",
+      "alternate": "/services/ai-content-creation.html",
+      "type": "service",
+      "serviceName": "إنشاء محتوى بالذكاء الاصطناعي",
+      "title": "إنشاء محتوى بالذكاء الاصطناعي للتجارة الإلكترونية | إمبيريكس لابز",
+      "description": "سرّع الإبداع مع جودة عالية. إمبيريكس لابز تستخدم أدوات الذكاء الاصطناعي لمرئيات المنتجات وتنويعات الإعلانات لحملات الأداء.",
+      "keywords": "محتوى ذكاء اصطناعي تجارة إلكترونية, تصوير منتجات AI",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "خدماتنا", "path": "/ar/services.html" },
+        { "name": "الإبداع بالذكاء الاصطناعي", "path": "/ar/services/ai-content-creation.html" }
+      ]
+    },
+    {
+      "file": "services/email-marketing.html",
+      "path": "/services/email-marketing.html",
+      "lang": "en",
+      "alternate": "/ar/services/email-marketing.html",
+      "type": "service",
+      "serviceName": "Email Marketing",
+      "title": "Ecommerce Email Marketing & Klaviyo Flows | Empirix Labs",
+      "description": "Turn one-time buyers into loyal customers. Empirix Labs builds Klaviyo flows, campaigns & retention strategies that lift LTV for ecommerce brands.",
+      "keywords": "ecommerce email marketing, Klaviyo agency GCC, abandoned cart email, retention marketing",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "Services", "path": "/services.html" },
+        { "name": "Email Marketing", "path": "/services/email-marketing.html" }
+      ]
+    },
+    {
+      "file": "ar/services/email-marketing.html",
+      "path": "/ar/services/email-marketing.html",
+      "lang": "ar",
+      "alternate": "/services/email-marketing.html",
+      "type": "service",
+      "serviceName": "البريد الإلكتروني والاحتفاظ",
+      "title": "تسويق بريد إلكتروني للتجارة الإلكترونية | إمبيريكس لابز",
+      "description": "حوّل المشترين لمرة واحدة إلى عملاء دائمين. إمبيريكس لابز تبني تدفقات Klaviyo وحملات بريد ترفع القيمة الدائمة للعميل.",
+      "keywords": "بريد إلكتروني تجارة إلكترونية, وكالة كلافيو, سلة متروكة",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "خدماتنا", "path": "/ar/services.html" },
+        { "name": "البريد الإلكتروني", "path": "/ar/services/email-marketing.html" }
+      ]
+    },
+    {
+      "file": "services/content-production.html",
+      "path": "/services/content-production.html",
+      "lang": "en",
+      "alternate": "/ar/services/content-production.html",
+      "type": "service",
+      "serviceName": "Content Production",
+      "title": "Ecommerce Content Production & Product Photography | Empirix Labs",
+      "description": "Premium brand content from concept to delivery. Product shoots, lifestyle visuals & storytelling content managed end-to-end by Empirix Labs.",
+      "keywords": "ecommerce content production, product photography GCC, brand content agency",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "Services", "path": "/services.html" },
+        { "name": "Content Production", "path": "/services/content-production.html" }
+      ]
+    },
+    {
+      "file": "ar/services/content-production.html",
+      "path": "/ar/services/content-production.html",
+      "lang": "ar",
+      "alternate": "/services/content-production.html",
+      "type": "service",
+      "serviceName": "إنتاج المحتوى",
+      "title": "إنتاج محتوى وتصوير منتجات للتجارة الإلكترونية | إمبيريكس لابز",
+      "description": "محتوى علامة تجارية من الفكرة للتسليم. تصوير منتجات، صور أسلوب حياة ومحتوى سردي بإدارة كاملة من إمبيريكس لابز.",
+      "keywords": "إنتاج محتوى تجارة إلكترونية, تصوير منتجات الخليج",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "خدماتنا", "path": "/ar/services.html" },
+        { "name": "إنتاج المحتوى", "path": "/ar/services/content-production.html" }
+      ]
+    },
+    {
+      "file": "services/mobile-reels-production.html",
+      "path": "/services/mobile-reels-production.html",
+      "lang": "en",
+      "alternate": "/ar/services/mobile-reels-production.html",
+      "type": "service",
+      "serviceName": "Mobile Reels Production",
+      "title": "UGC Reels & TikTok Production for Ecommerce Ads | Empirix Labs",
+      "description": "Scroll-stopping Reels & TikToks built to convert. Fast mobile-first production, native UGC style & performance-ready edits for paid social.",
+      "keywords": "UGC reels production, TikTok ads ecommerce, short form video agency GCC, UGC reels Saudi Arabia",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "Services", "path": "/services.html" },
+        { "name": "Mobile Reels", "path": "/services/mobile-reels-production.html" }
+      ]
+    },
+    {
+      "file": "ar/services/mobile-reels-production.html",
+      "path": "/ar/services/mobile-reels-production.html",
+      "lang": "ar",
+      "alternate": "/services/mobile-reels-production.html",
+      "type": "service",
+      "serviceName": "إنتاج ريلز وفيديو قصير",
+      "title": "إنتاج ريلز وTikTok لإعلانات التجارة الإلكترونية | إمبيريكس لابز",
+      "description": "ريلز وتيك توك تلفت الانتباه وتبيع. إنتاج سريع بأسلوب UGC أصلي ومونتاج جاهز لحملات السوشيال المدفوعة.",
+      "keywords": "إنتاج ريلز, تيك توك تجارة إلكترونية, فيديو UGC",
+      "priority": 0.85,
+      "changefreq": "weekly",
+      "breadcrumb": [
+        { "name": "خدماتنا", "path": "/ar/services.html" },
+        { "name": "فيديو قصير", "path": "/ar/services/mobile-reels-production.html" }
+      ]
+    },
+    {
+      "file": "blog/index.html",
+      "path": "/blog/",
+      "lang": "en",
+      "type": "blog-index",
+      "title": "Ecommerce Growth Blog | Performance Marketing & CRO Insights | Empirix Labs",
+      "description": "Empirix Labs Blog — actionable guides on scaling ecommerce in the GCC, Europe & US: Meta ads, Shopify CRO, email flows, UGC Reels & AI content.",
+      "keywords": "ecommerce blog GCC, performance marketing Gulf, performance marketing tips, Shopify CRO guide",
+      "priority": 0.9,
+      "changefreq": "weekly",
+      "breadcrumb": [{ "name": "Blog", "path": "/blog/" }]
+    },
+    {
+      "file": "blog/how-to-scale-ecommerce-egypt-mena.html",
+      "path": "/blog/how-to-scale-ecommerce-egypt-mena.html",
+      "lang": "en",
+      "type": "article",
+      "title": "How to Scale Ecommerce in Egypt & MENA (2026 Guide) | Empirix Labs",
+      "description": "5 proven strategies to scale your ecommerce brand in Egypt & MENA: Meta ads, payments, fulfillment & profit-focused growth.",
+      "keywords": "scale ecommerce Egypt, ecommerce growth MENA, DTC Egypt",
+      "published": "2025-02-22",
+      "priority": 0.75,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "Blog", "path": "/blog/" },
+        { "name": "Scale Ecommerce Egypt & MENA", "path": "/blog/how-to-scale-ecommerce-egypt-mena.html" }
+      ]
+    },
+    {
+      "file": "blog/shopify-cro-checklist-increase-conversion.html",
+      "path": "/blog/shopify-cro-checklist-increase-conversion.html",
+      "lang": "en",
+      "type": "article",
+      "title": "Shopify CRO Checklist: 12 Fixes to Increase Conversion | Empirix Labs",
+      "description": "A practical Shopify CRO checklist — checkout, speed, trust signals & product pages — to lift conversion rate without more ad spend.",
+      "keywords": "Shopify CRO, increase conversion rate, ecommerce CRO checklist",
+      "published": "2025-02-22",
+      "priority": 0.75,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "Blog", "path": "/blog/" },
+        { "name": "Shopify CRO Checklist", "path": "/blog/shopify-cro-checklist-increase-conversion.html" }
+      ]
+    },
+    {
+      "file": "blog/meta-ads-egypt-roas-scaling-guide.html",
+      "path": "/blog/meta-ads-egypt-roas-scaling-guide.html",
+      "lang": "en",
+      "type": "article",
+      "title": "Meta Ads in Egypt: ROAS Targets & Scaling Guide | Empirix Labs",
+      "description": "How to hit ROAS targets and scale Meta ads for ecommerce brands in Egypt — structure, creative testing & budget rules.",
+      "keywords": "Meta ads Egypt, ROAS ecommerce, Facebook ads Egypt scaling",
+      "published": "2025-02-22",
+      "priority": 0.75,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "Blog", "path": "/blog/" },
+        { "name": "Meta Ads Egypt ROAS Guide", "path": "/blog/meta-ads-egypt-roas-scaling-guide.html" }
+      ]
+    },
+    {
+      "file": "blog/email-marketing-ecommerce-abandoned-cart.html",
+      "path": "/blog/email-marketing-ecommerce-abandoned-cart.html",
+      "lang": "en",
+      "type": "article",
+      "title": "Abandoned Cart Email Flows for Ecommerce | Empirix Labs",
+      "description": "Build high-converting abandoned cart & post-purchase email flows that recover revenue and increase customer lifetime value.",
+      "keywords": "abandoned cart email, ecommerce email flows, Klaviyo abandoned cart",
+      "published": "2025-02-22",
+      "priority": 0.75,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "Blog", "path": "/blog/" },
+        { "name": "Abandoned Cart Emails", "path": "/blog/email-marketing-ecommerce-abandoned-cart.html" }
+      ]
+    },
+    {
+      "file": "blog/ugc-reels-ecommerce-performance-ads.html",
+      "path": "/blog/ugc-reels-ecommerce-performance-ads.html",
+      "lang": "en",
+      "type": "article",
+      "title": "Why UGC Reels Outperform Static Ads for Ecommerce | Empirix Labs",
+      "description": "Data-backed reasons UGC-style Reels beat static creatives in paid social — and how to brief, test & scale winning formats.",
+      "keywords": "UGC reels ads, ecommerce video ads, TikTok performance creative",
+      "published": "2025-02-22",
+      "priority": 0.75,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "Blog", "path": "/blog/" },
+        { "name": "UGC Reels vs Static Ads", "path": "/blog/ugc-reels-ecommerce-performance-ads.html" }
+      ]
+    },
+    {
+      "file": "blog/ai-product-photography-ecommerce-brands.html",
+      "path": "/blog/ai-product-photography-ecommerce-brands.html",
+      "lang": "en",
+      "type": "article",
+      "title": "AI Product Photography for Ecommerce Brands | Empirix Labs",
+      "description": "When AI product photography makes sense for ecommerce — speed, cost & quality tradeoffs plus workflow tips for ad-ready visuals.",
+      "keywords": "AI product photography, AI ecommerce images, generative product photos",
+      "published": "2025-02-22",
+      "priority": 0.75,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "Blog", "path": "/blog/" },
+        { "name": "AI Product Photography", "path": "/blog/ai-product-photography-ecommerce-brands.html" }
+      ]
+    }
+  ]
+}

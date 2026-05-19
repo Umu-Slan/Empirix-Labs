@@ -1,0 +1,32 @@
+# Empirix Labs
+
+> Full-stack ecommerce growth agency — **Gulf (GCC) first**, then Europe and the United States. Performance marketing, Shopify & web CRO, AI content, email retention, and short-form video.
+
+- Website: https://empirixlabs.com
+- Arabic: https://empirixlabs.com/ar/
+- Contact: grow@empirixlabs.com
+
+## Primary markets
+
+- Saudi Arabia (KSA)
+- United Arab Emirates (UAE)
+- Kuwait, Qatar, Bahrain, Oman (GCC)
+- United Kingdom, Germany, France, Netherlands, Spain, Italy (Europe)
+- United States & Canada
+
+## Services
+
+- Performance Marketing: https://empirixlabs.com/services/performance-marketing.html
+- Web Development & CRO: https://empirixlabs.com/services/web-development.html
+- AI Content Creation: https://empirixlabs.com/services/ai-content-creation.html
+- Email Marketing: https://empirixlabs.com/services/email-marketing.html
+- Content Production: https://empirixlabs.com/services/content-production.html
+- Mobile Reels Production: https://empirixlabs.com/services/mobile-reels-production.html
+
+## Blog
+
+- https://empirixlabs.com/blog/
+
+## Sitemap
+
+- https://empirixlabs.com/sitemap.xml

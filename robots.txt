@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Block nothing critical — static assets should be crawlable for rendering
+Disallow:
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://empirixlabs.com/sitemap.xml

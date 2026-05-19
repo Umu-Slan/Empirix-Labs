@@ -1,0 +1,43 @@
+{
+  "url": "https://empirixlabs.com",
+  "name": "Empirix Labs",
+  "nameAr": "إمبيريكس لابز",
+  "tagline": "Market Emperors' Maker",
+  "taglineAr": "نصنع أباطرة السوق",
+  "email": "grow@empirixlabs.com",
+  "ogImage": "https://empirixlabs.com/images/empirix-logo.png",
+  "logo": "https://empirixlabs.com/images/empirix-logo.png",
+  "locale": "en_US",
+  "localeAr": "ar_SA",
+  "marketsLabelEn": "GCC · Europe · United States",
+  "marketsLabelAr": "الخليج · أوروبا · أمريكا",
+  "orgDescriptionEn": "Full-stack ecommerce growth agency built for the Gulf (GCC) first — then Europe and the United States. Performance marketing, web CRO, AI content, email & short-form video.",
+  "orgDescriptionAr": "وكالة نمو متكاملة للتجارة الإلكترونية — نركّز على الخليج أولاً، ثم أوروبا والولايات المتحدة. تسويق أداء، مواقع وتحويل، محتوى ذكاء اصطناعي، بريد إلكتروني وفيديو قصير.",
+  "areaServed": [
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Kuwait",
+    "Qatar",
+    "Bahrain",
+    "Oman",
+    "Gulf Cooperation Council",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Netherlands",
+    "Spain",
+    "Italy",
+    "Europe",
+    "United States",
+    "Canada"
+  ],
+  "serviceTypes": [
+    "Performance Marketing",
+    "Ecommerce Web Development",
+    "Conversion Rate Optimization",
+    "AI Content Creation",
+    "Email Marketing",
+    "Content Production",
+    "Short-Form Video Production"
+  ]
+}

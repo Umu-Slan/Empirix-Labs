@@ -1,0 +1,4 @@
+# Netlify / compatible hosts — canonical host & trailing slash
+https://www.empirixlabs.com/*  https://empirixlabs.com/:splat  301!
+http://empirixlabs.com/*     https://empirixlabs.com/:splat  301!
+http://www.empirixlabs.com/* https://empirixlabs.com/:splat  301!
